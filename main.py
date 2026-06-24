@@ -1,7 +1,7 @@
 import streamlit as st
 import time
 
-st.set_page_config(page_title="Pesca das Rimas", page_icon="🐟")
+st.set_page_config(page_title="Pescador de Rimas", page_icon="🐟")
 
 # Estilos visuais
 st.markdown("""
@@ -28,7 +28,7 @@ def enviar_rima():
 if 'fase' not in st.session_state:
     st.session_state.fase = 'selecao'
 
-st.title("🐟 Jogo da Pesca: Rimas")
+st.title("🐟 Pescador de Rimas")
 st.write("### Professoras Priscila e Fabíula")
 
 # LISTA CORRIGIDA: 3 é AMOR
